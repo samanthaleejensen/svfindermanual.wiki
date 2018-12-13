@@ -12,13 +12,13 @@ I'm starting with the tools whose output is combined by the machine learning met
 
 Tool | Documentation written | Installed on Hoffman2 | Wrapper available | Example runs available | Example output available
 -----|-----------------------|-----------------------|-------------------|------------------------|-------------------------
-[LUMPY](https://github.com/samanthaleejensen/svfindermanual/wiki/Lumpy) | ✓ | ✓ | ✓ | ✓ | ✓ 
-[BreakDancer](https://github.com/samanthaleejensen/svfindermanual/wiki/Breakdancer) | ✗ | ✓ | ✓ | ✓ | ✓
+[LUMPY](https://github.com/samanthaleejensen/svfindermanual/wiki/LUMPY) | ✓ | ✓ | ✓ | ✓ | ✓ 
+[BreakDancer](https://github.com/samanthaleejensen/svfindermanual/wiki/BreakDancer) | ✗ | ✓ | ✓ | ✓ | ✓
 [Genome STRiP](https://github.com/samanthaleejensen/svfindermanual/wiki/Genome-STRiP) | ✗ | ✓ | ✗ | ✗ | ✗
 [CNVnator](https://github.com/samanthaleejensen/svfindermanual/wiki/CNVnator) | ✗ | ✓ | ✓ | ✗ | ✗
-[BreakSeq](https://github.com/samanthaleejensen/svfindermanual/wiki/breakseq) | ✗ | ✓ | ✗ | ✗ | ✗
-[cn.MOPS](https://github.com/samanthaleejensen/svfindermanual/wiki/CN.mops) | ✗ | ✓ | ✗ | ✗ | ✗
-[DELLY](https://github.com/samanthaleejensen/svfindermanual/wiki/CN.mops) | ✗ | ✓ | ✓ | ✗ | ✗
+[BreakSeq](https://github.com/samanthaleejensen/svfindermanual/wiki/BreakSeq) | ✗ | ✓ | ✗ | ✗ | ✗
+[cn.MOPS](https://github.com/samanthaleejensen/svfindermanual/wiki/cn.MOPS) | ✗ | ✓ | ✗ | ✗ | ✗
+[DELLY](https://github.com/samanthaleejensen/svfindermanual/wiki/DELLY) | ✗ | ✓ | ✓ | ✗ | ✗
 **_[FusorSV](https://github.com/samanthaleejensen/svfindermanual/wiki/FusorSV)_** | **_✗_** | **_✓_** | **_✓_** | **_✗_** | **_✗_**
 
 I'm a graduate student at UCLA and will also push accessible scripts I write to run these tools on UCLA's Hoffman2 supercomputer. They might not be useful to you at another institution, but they can show you examples of how to make the tools work on a system where you don't have root access.
