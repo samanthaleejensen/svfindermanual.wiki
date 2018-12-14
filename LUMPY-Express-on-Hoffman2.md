@@ -296,3 +296,7 @@ Error: -B is required
 ```
 
 You will not need to repeat these steps again. 
+
+### CHECK THE CONFIGURATION FILE
+
+You may need to update the configuration file so that LUMPY Express knows where to look for the files it uses. It looks like the new version automatically detects the necessary dependencies, but in case that doesn't work on your server, I've written a description of the `lumpyexpress.config` file [here](https://github.com/samanthaleejensen/svfindermanual/wiki/The-LUMPY-Express-configuration-file).
