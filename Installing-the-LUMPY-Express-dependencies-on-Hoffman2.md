@@ -1,5 +1,6 @@
 In order for the software to install and function properly you will need to make sure you also have the following also available on your Hoffman2 account:
 - *[Samtools (0.1.18+)](http://www.htslib.org/)*  
+
   Hoffman2 already has Samtools downloaded on the cluster. However, your user will not be able to access it unless you load it to your user.
 
   Type the following to get it:
@@ -8,7 +9,7 @@ In order for the software to install and function properly you will need to make
 
   The default version is Samtools 0.1.19, however you can get alternate versions by typing the version number after:
 
-  ```
+  ```console
   [samlj@login4 ~]$ module load samtools/1.2
     Unloading the conflicting module 'samtools/0.1.19'
   ```
@@ -20,12 +21,13 @@ In order for the software to install and function properly you will need to make
   module load samtools/1.2`
   ```
 - [SAMBLASTER (0.1.19+)](https://github.com/GregoryFaust/samblaster)  
+
   Using the link above, download Samblaster to your personal directory using git:
 
   `git clone https://github.com/GregoryFaust/samblaster.git`
 
   Running that should look something like this:
-  ```
+  ```console
   [samlj@login4 ~]$ git clone https://github.com/GregoryFaust/samblaster.git
     Initialized empty Git repository in /u/home/s/samlj/samblaster/.git/
     remote: Counting objects: 201, done.
@@ -44,7 +46,7 @@ In order for the software to install and function properly you will need to make
   `make`
 
   Running those steps should look similar to this:
-  ```
+  ```console
   [samlj@login4 ~]$ cd samblaster/
   [samlj@login4 samblaster]$ ls
   LICENSE.txt  Makefile  README.md  samblaster.cpp  SAMBLASTER_Supplemental.pdf  sbhash.cpp  sbhash.h
@@ -54,7 +56,7 @@ In order for the software to install and function properly you will need to make
   g++ -o samblaster samblaster.o sbhash.o
   ```
   If you type `samblaster` now you should see the following:
-  ```
+  ```console
   [samlj@login4 samblaster]$ ls 
   LICENSE.txt  Makefile  README.md  samblaster samblaster.cpp  samblaster.o SAMBLASTER_Supplemental.pdf  sbhash.h sbhash.cpp sbhash.o
   [samlj@login4 samblaster]$ samblaster
@@ -64,7 +66,7 @@ In order for the software to install and function properly you will need to make
   ▊
   ```
   Type `CTRL-C` to exit samblaster environment:
-  ```
+  ```console
   samblaster: Version 0.1.22
   samblaster: Inputting from stdin
   samblaster: Outputting to stdout
@@ -73,7 +75,7 @@ In order for the software to install and function properly you will need to make
   ```
 
   For both Lumpy-Express and Samblaster we will need our own `/bin`, since Hoffman2 does not give us write access to `/usr/bin` on the cluster. You can solve this problem by creating a `/bin` of your own in the home folder. 
-  ```
+  ```console
   [samlj@login4 samblaster]$ cd ..
   [samlj@login4 ~]$ ls
   bin  samblaster  software
@@ -95,7 +97,7 @@ In order for the software to install and function properly you will need to make
   `cd`
   
   You should be able to see your `.bash_profile` with the command `ls -la`:
-  ```
+  ```console
   [samlj@login4 ~]$ ls -la
   total 164
   drwx------  21 samlj wyan  4096 Aug 3 11:36  .
@@ -129,7 +131,7 @@ In order for the software to install and function properly you will need to make
 
   Once you begin your new session, you should be able to access the samblaster executable from anywhere on your user.
 
-  ```
+  ```console
   [samlj@login4 ~]$ samblaster
   samblaster: Version 0.1.22
   samblaster: Inputting from stdin
@@ -138,4 +140,56 @@ In order for the software to install and function properly you will need to make
   ```
 
   You will not need to repeat these steps again.
+
 - *[Python 2.7](https://www.python.org/) with [pysam (0.8.3+)](https://github.com/pysam-developers/pysam) and [NumPy (1.8.1+)](http://www.numpy.org/)*
+  
+  The default Python version on Hoffman2 is 2.6 as you can see below:
+  ```console
+  [samlj@login4 ~]$ module load python
+  [samlj@login4 ~]$ python --version
+  Python 2.6.6
+  ```
+  We can see all of the available Python versions and then choose to load version 2.7 as follows:
+  ```console
+  [samlj@login4 ~]$ module avail python
+  ------------------------------------------ /u/local/Modules/modulefiles -------------------------------------------
+  python/2.6(default)  python/2.7.13_shared python/3.4           python/3.7.0
+  python/2.7           python/2.7.3         python/3.6.1         python/anaconda2
+  python/2.7.13        python/3.1           python/3.6.1_shared  python/anaconda3
+  [samlj@login4 ~]$ module load python/2.7
+	Unloading the conflicting module 'python/2.6'
+
+  The 'python/2.6' module is being unloaded
+  [samlj@login4 ~]$ python --version
+  Python 2.7.2
+  ```
+  You can test if python modules pysam and numpy are available on this version of python by typing them into the interpreter:
+  ```console
+  [samlj@login4 ~]$ python
+  Python 2.7.2 (default, Mar  7 2012, 13:27:55)
+  [GCC 4.4.6 20110731 (Red Hat 4.4.6-3)] on linux2
+  Type "help", "copyright", "credits" or "license" for more information.
+  >>> import pysam
+  >>> pysam
+  <module 'pysam' from '/u/home/s/samlj/.local/lib/python2.7/site-packages/pysam/__init__.pyc'>
+  >>> numpy
+  <module 'numpy' from '/u/local/apps/python/2.7.2/lib/python2.7/site-packages/numpy/__init__.pyc'>
+  >>> ▊
+  ```
+  If they are not present you will see an error message:
+  ```console
+  >>> import pysam
+  Traceback (most recent call last):
+    File "<stdin>", line 1, in <module>
+  ImportError: No module named pysam
+  ```
+  If you see that message when trying to import the module, exit the Python interpreter and use the following command to download it to your user:
+  ```console
+  >>> quit()
+  [samlj@login4 ~]$ pip install pysam --user
+  ```
+  If that command is giving an error message, check that you have loaded Python 2.7 or higher. Version 2.6 does not have the pip tool installed. Also note that any of these modules you download will only be available on the Python version you downloaded it on. You will not have to download these Python modules each session as long as you remember to load the correct Python version each time.
+
+---
+
+That's all the dependencies for LUMPY-Express! To return to the main LUMPY article click [here](https://github.com/samanthaleejensen/svfindermanual/wiki/LUMPY). Click [here]() to go directly to the page about downloading LUMPY-Express on Hoffman2 and the path for the existing install.
