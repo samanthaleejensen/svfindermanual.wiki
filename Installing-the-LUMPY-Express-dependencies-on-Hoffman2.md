@@ -192,4 +192,4 @@ In order for the software to install and function properly you will need to make
 
 ---
 
-That's all the dependencies for LUMPY-Express! To return to the main LUMPY article click [here](https://github.com/samanthaleejensen/svfindermanual/wiki/LUMPY). Click [here]() to go directly to the page about downloading LUMPY-Express on Hoffman2 and the path for the existing install.
+That's all the dependencies for LUMPY-Express! To return to the main LUMPY article click [here](https://github.com/samanthaleejensen/svfindermanual/wiki/LUMPY). Click [here](https://github.com/samanthaleejensen/svfindermanual/wiki/LUMPY-Express-on-Hoffman2) to go directly to the page about downloading LUMPY-Express on Hoffman2 and the path for the existing install.
