@@ -1,5 +1,5 @@
 In order for the software to install and function properly you will need to make sure you also have the following also available on your Hoffman2 account:
-- *[Samtools (0.1.18+)](http://www.htslib.org/)*  
+- ### *[Samtools (0.1.18+)](http://www.htslib.org/)*  
 
   Hoffman2 already has Samtools downloaded on the cluster. However, your user will not be able to access it unless you load it to your user.
 
@@ -20,7 +20,7 @@ In order for the software to install and function properly you will need to make
   module load python/2.7
   module load samtools/1.2`
   ```
-- [SAMBLASTER (0.1.19+)](https://github.com/GregoryFaust/samblaster)  
+- ### [SAMBLASTER (0.1.19+)](https://github.com/GregoryFaust/samblaster)  
 
   Using the link above, download Samblaster to your personal directory using git:
 
@@ -141,7 +141,7 @@ In order for the software to install and function properly you will need to make
 
   You will not need to repeat these steps again.
 
-- *[Python 2.7](https://www.python.org/) with [pysam (0.8.3+)](https://github.com/pysam-developers/pysam) and [NumPy (1.8.1+)](http://www.numpy.org/)*
+- ### *[Python 2.7](https://www.python.org/) with [pysam (0.8.3+)](https://github.com/pysam-developers/pysam) and [NumPy (1.8.1+)](http://www.numpy.org/)*
   
   The default Python version on Hoffman2 is 2.6 as you can see below:
   ```console
