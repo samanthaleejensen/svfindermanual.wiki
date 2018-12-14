@@ -1,0 +1,2 @@
+This page assumes that you have already verified that you have access to the LUMPY-Express prerequisites. We will be using their location later when we build our config file so if you don't know that you have the necessary dependencies, see [Installing the LUMPY-Express dependencies on Hoffman2](https://github.com/samanthaleejensen/svfindermanual/wiki/Installing-the-LUMPY-Express-dependencies-on-Hoffman2).
+
