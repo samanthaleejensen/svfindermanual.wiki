@@ -30,11 +30,7 @@ lumpy  lumpyexpress  lumpyexpress.config  lumpy_filter
 
 If you're like me and don't have root access where you're installing LUMPY, you can follow [these](https://github.com/samanthaleejensen/svfindermanual/wiki/LUMPY-Express-on-Hoffman2) instructions to properly install it locally. If not, type `cp bin/* /usr/local/bin/.` to move the executables and config file where they need to be for them to be in your path and run from anywhere on your user.
 
-You will not need to repeat these steps again.
-
 You may need to update the configuration file so that LUMPY Express knows where to look for the files it uses. It looks like the new version automatically detects the necessary dependencies, but in case that doesn't work on your server, I've written a description of the `lumpyexpress.config` file [here](https://github.com/samanthaleejensen/svfindermanual/wiki/The-LUMPY-Express-configuration-file).
-
-
 
 ---
 
